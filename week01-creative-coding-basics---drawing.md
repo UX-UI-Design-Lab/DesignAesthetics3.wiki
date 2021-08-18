@@ -8,7 +8,7 @@ agenda:
 ---
 
 ### introduction
-We have about 30 students. we will meet twice a week for about three hours each for seven weeks. There will be four main assignments and one final presentation. During classtime, 1) we will do some hands-on activities either individually or as a group and discuss/share what we learned from the activity; 2) we will do some internet search to find examples and analyze the visual elements so we can learn how to design from previous works; 3) we will write, experiment, debug, and criticize with the codes how to design visuals on screen. 
+We have about 30 students (per session). we will meet twice a week for about three hours each for seven weeks. There will be four main assignments and one final presentation. During classtime, 1) we will do some hands-on activities either individually or as a group and discuss/share what we learned from the activity; 2) we will do some internet search to find examples and analyze the visual elements so we can learn how to design from previous works; 3) we will write, experiment, debug, and criticize with the codes how to design visuals on screen. 
 
 ### about creative coding
 
@@ -58,7 +58,7 @@ Before you exit the class meeting, I want you to save your work (make sure the s
 
 ### assignment01
 
-Create a simple composition with five lines (or line segments) on the canvas sized 600px by 600px. You may experiment with various thickness, length, and colors.
+Create a simple composition with five shapes in total, lines (or line segments) or circle only, on the canvas sized 600px by 600px. You may experiment with various thickness, length, size, and colors but the total number of shapes should be five. For example, you can make five lines; five circles; or two lines and three circles into the composition. 
  
  
 
