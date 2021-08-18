@@ -58,7 +58,12 @@ Before you exit the class meeting, I want you to save your work (make sure the s
 
 ### assignment01
 
-Create a simple composition with five shapes in total, lines (or line segments) or circle only, on the canvas sized 600px by 600px. You may experiment with various thickness, length, size, and colors but the total number of shapes should be five. For example, you can make five lines; five circles; or two lines and three circles into the composition. 
+Create a simple composition on the canvas sized 600px by 600px, with lines and circles - up to five shapes in total. 
+Must include one line (or line segment) and one circle.  
+
+You may experiment with various thickness, length, size, and colors but the total number of shapes should be less than five including one line and one circle. for example:
+- acceptable: one line + one circle, two lines + one circle, one lines + two circles, four lines + one circle 
+- NOT acceptable: five lines only, five circles only, ten lines and one circle, five circles and one line. 
  
  
 
