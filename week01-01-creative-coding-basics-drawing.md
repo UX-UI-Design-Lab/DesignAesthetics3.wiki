@@ -8,7 +8,7 @@ agenda:
 ---
 
 ### introduction
-We have about 30 students (per session). we will meet twice a week for about three hours each for seven weeks. There will be four main assignments and one final presentation. During classtime, 1) we will do some hands-on activities either individually or as a group and discuss/share what we learned from the activity; 2) we will do some internet search to find examples and analyze the visual elements so we can learn how to design from previous works; 3) we will write, experiment, debug, and criticize with the codes how to design visuals on screen. 
+We have about 20 students (per session). we will meet twice a week for about three hours each for seven weeks. There will be four main assignments and one final presentation. During classtime, 1) we will do some hands-on activities either individually or as a group and discuss/share what we learned from the activity; 2) we will do some internet search to find examples and analyze the visual elements so we can learn how to design from previous works; 3) we will write, experiment, debug, and criticize with the codes how to design visuals on screen. 
 
 ### about creative coding
 
