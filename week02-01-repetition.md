@@ -82,7 +82,7 @@ For example, I would like to make a variable for the width of my shape. I want t
      // define the variable, I will use var (var-iable)
      var myWidth; 
 
-     // initial value, half of canvas width. I know I can use the system variable "width" here (check if it turns pink, which means it is reserved word for system operation)
+     // initial value, half of canvas width. I know I can use the system variable "width" here)
      myWidth = width / 2 
      
      // use the variable myWidth to draw a rectangle
@@ -97,9 +97,11 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let
 
 `const` is another way to define/declare variables, but this is for the read-only variables. That means once you setup the value, you cannot update the value later. It is useful to use `const` when you don't want to make a change of its value by mistake. 
 
-We will mostly use `let` but sometimes I may mix with `var`. 
+We will mostly use `let` (but I may use `var` for some special occasions). 
 
+### activity: grid system
 
+I want you to draw grid system. 
       
 
 
