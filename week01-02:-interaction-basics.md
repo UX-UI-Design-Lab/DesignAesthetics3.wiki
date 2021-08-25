@@ -104,7 +104,7 @@ https://p5js.org/reference/#/p5/colorMode
 
 In RGB mode, you will put three numbers how much you want to turn on red, green, blue lamps on the screen per each pixel. 255 means fully on (brightest) and 0 means off (no light). If you put all 255, which means you will turn all the lamps on in the full intensity, the brightest color with three primary colors will turn white. On the other hand, if you put all 0, you will turn off all the lamps, and the pixel will show no light = black. Each number can be re-coded as hexadecimal (2 power of 8 = 2 power of 4 * 2 power of 4). So, 255 RGB can be expressed hex code, which is normally marked with # (#000000 for black, #FFFFFF for white - F means number 15).
 
-You can adjust the transparency (opacity) alpha, 0 - 1. For example, in RGBA mode `fill(255, 0, 0, 0.5)` will use 50% semi-transparent red. 
+You can adjust the transparency (opacity) alpha, 0 - 255. For example, in RGBA mode `fill(255, 0, 0, 128)` will use 50% semi-transparent red. 
 
 We will revisit this color (for HSL) later.
 
