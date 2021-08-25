@@ -134,33 +134,33 @@ This is the first attempt:
 And I realize that I can use the system variable width, so rewrite the code
 
      // the first vertical line
-     line(0, 0, 0, width);
+     line(0, 0, 0, height);
   
      // the second vertical line
-     line(width/3, 0, width/3, width);
+     line(width/3, 0, width/3, height);
   
      // the third vertical line
-     line(width/3 * 2, 0, width /3 *2, width);
+     line(width/3 * 2, 0, width /3 *2, height);
   
      // the first horizontal line
-     line(0, 0, height, 0);
+     line(0, 0, width, 0);
   
      // the second horizontal line
-     line(0, height/3, height, height/3);
+     line(0, height/3, width, height/3);
   
      // the third horizontal line
-     line(0, height/3 * 2, height, height /3 *2);
+     line(0, height/3 * 2, width, height /3 *2);
 
 Then, I can see a pattern: the changes happen with the multiples!
 
      // the first vertical line
-     line(width/3 * 0, 0, width/3 * 0, width);
+     line(width/3 * 0, 0, width/3 * 0, height);
   
      // the second vertical line
-     line(width/3 * 1, 0, width/3 * 1, width);
+     line(width/3 * 1, 0, width/3 * 1, height);
   
      // the third vertical line
-     line(width/3 * 2, 0, width /3 *2, width);
+     line(width/3 * 2, 0, width /3 *2, height);
 
 I think it would be great to have something for width/3 * {0, 1, 2} changes. A variable would be great. 
 
@@ -179,11 +179,66 @@ Then, I need to find the way change the index from 0 to 2. Here we need to learn
 
 ### `for` statement
 
+`for` is used to create a loop - so you can repeat the code as many as you want. 
 
+https://p5js.org/reference/#/p5/for
 
+The syntax of for is:
 
+      for(initial-condition; end-condition; how much to skip) {
+          what you want to repeat;
+      }
 
+(NOTE: you don't need to put ; after `}` )
 
+What I plan is using the variable `i` three times, from 0, 1, and 2. If I start with i=0, increasing i by +1 will work, until count 3. This is how you write that plan:
+
+      for (i = 0; i < 3; i++) {
+
+- i < 3 means, until i is less than three - or count 3 then end the process.
+- i++ means you will increate i value by adding number 1. It is same as i = i + 1; or i += 1; For this form, important thing is that `=` doesn't means equal, but "assign". It goes from the right side, first do i + 1 (old i plus one) and then put the outcome into (=) the left side (i, a new refreshed i).
+- if I forgot the declare the variable "i", I can do it inside of for when set up the initial value like `if(let i = 0; ...`
+
+I would like to draw the lines three times, so the complete code will look like this:
+
+     for(let i = 0; i < 3; i++) {
+         line(width/3 * i, 0, width/3 * i, height);
+     }
+
+And we can make the code look simpler, by assign `width/3*i` to the variable `positionX`: 
+
+     let positionX; 
   
+     for(let i = 0; i < 3; i++) {
+         positionX = width/3 * i;
+         line(positionX, 0, positionX, height);
+     }
+
+One step further, if I want to change the number of lines later, I think I can make that number of grid as a variable and replace "3" (currently 3-column grid system) with that variable (let's call it n, for n-grid system).
+
+     let positionX; 
+     let n = 3; // start with 3-column system but I can change it later
+  
+     for(let i = 0; i < n; i++) {
+         positionX = width/n * i;
+         line(positionX, 0, positionX, height);
+     }
+
+Then, can you add three horizontal lines? Steps to follow:
+
+- have a variable for indexing i (=counter)
+- set up `for` with how to start, how to end, and how to skip between start to end. `i = 0; i < 3; i++;`
+- write the code you want to repeat, ex. I want to draw a line: `line(0, height/3 * i, width, height/3 * i);`
+- or make another variable to calculate `height/3 * i`
+- and/or make another variable to set the number of row and replace 3 with it.
+
+     let positionY; 
+     let m = 3; // start with 3-column system but I can change it later
+  
+     for(let i = 0; i < m; i++) {
+         positionY = height/m * i;
+         line(0, positionY, width, positionY);
+     }
+
 
 
