@@ -105,7 +105,7 @@ We will mostly use `let` (but I may use `var` for some special occasions).
 
 I want you to draw grid system. You can pick the number (between 3 to 16), for example 3, then make a 3 by 3 grid system. Provide lines to mark the grid - for example 3 by 3, you will draw 3 vertical lines to mark 3 columns and 3 horizontal lines to mark 3 rows. Think (and write) the coordinates (x, y) for each grid line. 
 
-Then we will draw that grids in p5. 
+Then we will draw that grid-system in p5. 
 
 ---
 
@@ -240,5 +240,18 @@ Then, can you add three horizontal lines? Steps to follow:
           line(0, positionY, width, positionY);
        }
 
+By now, can you draw by code the grid system you sketched? What do you need to change from the example above? Share your published link via Canvas.
+
+---
+
+### Nested Loop
+
+
+
+### assignment2: tessellation
+
+I want you to draw a tessellation (2-d pattern) - you will repeat the unit shape(s) into the grid system of your choice. 
+
+The ideal condition would be the foreground figure (positive) and background figure are balanced; suggesting opposite meaning (so it can create a new meaning when they put together -- Refer to Escher's works). 
 
 
