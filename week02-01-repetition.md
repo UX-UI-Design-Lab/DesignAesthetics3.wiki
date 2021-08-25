@@ -99,9 +99,91 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let
 
 We will mostly use `let` (but I may use `var` for some special occasions). 
 
+--- 
+
 ### activity: grid system
 
-I want you to draw grid system. 
-      
+I want you to draw grid system. You can pick the number (between 3 to 16), for example 3, then make a 3 by 3 grid system. Provide lines to mark the grid - for example 3 by 3, you will draw 3 vertical lines to mark 3 columns and 3 horizontal lines to mark 3 rows. Think (and write) the coordinates (x, y) for each grid line. 
+
+Then we will draw that grids in p5. 
+
+---
+
+Basically, we can create the grid system with n * 2 number of lines (when you pick the number n). For 3 by 3, you will draw 6 lines. For 16 by 16, you will draw 32 lines. But you can find a rule how to draw each line, like draw the next line XXX distanced. If you can see that number pattern, write the note on your sketch.
+
+This is the first attempt:
+
+     // the first vertical line
+     line(0, 0, 0, 400);
+  
+     // the second vertical line
+     line(400/3, 0, 400/3, 400);
+  
+     // the third vertical line
+     line(400/3 * 2, 0, 400 /3 *2, 400);
+  
+     // the first horizontal line
+     line(0, 0, 400, 0);
+  
+     // the second horizontal line
+     line(0, 400/3, 400, 400/3);
+  
+     // the third horizontal line
+     line(0, 400/3 * 2, 400, 400 /3 *2);
+
+And I realize that I can use the system variable width, so rewrite the code
+
+     // the first vertical line
+     line(0, 0, 0, width);
+  
+     // the second vertical line
+     line(width/3, 0, width/3, width);
+  
+     // the third vertical line
+     line(width/3 * 2, 0, width /3 *2, width);
+  
+     // the first horizontal line
+     line(0, 0, height, 0);
+  
+     // the second horizontal line
+     line(0, height/3, height, height/3);
+  
+     // the third horizontal line
+     line(0, height/3 * 2, height, height /3 *2);
+
+Then, I can see a pattern: the changes happen with the multiples!
+
+     // the first vertical line
+     line(width/3 * 0, 0, width/3 * 0, width);
+  
+     // the second vertical line
+     line(width/3 * 1, 0, width/3 * 1, width);
+  
+     // the third vertical line
+     line(width/3 * 2, 0, width /3 *2, width);
+
+I think it would be great to have something for width/3 * {0, 1, 2} changes. A variable would be great. 
+
+     // make a variable for vertical line x-position
+     let positionX;
+
+and assign value width/3 * something. So another variable is needed - I would call it "i" for indexing (0, 1, 2, ...)
+
+     // make a variable for indexing, 0, 1, 2, ..., but start with 0
+     let i = 0; // set the initial value as 0 when the variable is created
+
+     // and assign the value "width/3 * i" to positionX
+     positionX = width/3 *i;
+     
+Then, I need to find the way change the index from 0 to 2. Here we need to learn about for-statement.
+
+### `for` statement
+
+
+
+
+
+
+  
 
 
