@@ -66,3 +66,40 @@ The other variables you may like is mouseX and mouseY -- the browser always dete
 
 (and this will give you lots of ideas how you can make some interesting interactive work!)
 
+### Make your own variable
+
+As I explained variable is an empty container -- so why not making my own variable if needed? The process will be like this: 
+
+- decide a name, it can be meaningful but it doesn't matter if not. It can be short (one letter) or long (but not too long, because if you have a long word, it is easy to make a typo). 
+- define the variable (or declare the name of your choice as a variable). There are three different types of variable definition: var, let, const (I will explain the differences later). 
+- put a initial value, if not the variable may come with garbage in it. (literally anything can be in it, just because it reuse the computer's memory which has been gone through many other business before - of course metaphorically)
+- update the value if needed
+- use it where you need to recall the related data (value in it).
+
+For example, I would like to make a variable for the width of my shape. I want to have the width of the shape as a half-size of the canvas size. Then, I want to use it to draw a rectangle and a circle with that variable. Here you go:
+
+     // decide a name, let's call it myWidth
+     // define the variable, I will use var (var-iable)
+     var myWidth; 
+
+     // initial value, half of canvas width. I know I can use the system variable "width" here (check if it turns pink, which means it is reserved word for system operation)
+     myWidth = width / 2 
+     
+     // use the variable myWidth to draw a rectangle
+     rect(0, 0, myWidth, myWidth);
+
+     // use the variable myWidth to draw a circle, I will set the center as myWidth and the diameter with myWidth
+     circle(myWidth, myWidth, myWidth);
+
+The other way you can define variables is using `let`. It works almost same way but the scope of the variable is limited within the block (inside of `{ ... }` ). For more information check the link below. 
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let#scoping_rules
+
+`const` is another way to define/declare variables, but this is for the read-only variables. That means once you setup the value, you cannot update the value later. It is useful to use `const` when you don't want to make a change of its value by mistake. 
+
+We will mostly use `let` but sometimes I may mix with `var`. 
+
+
+      
+
+
