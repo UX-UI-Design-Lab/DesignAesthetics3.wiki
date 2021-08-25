@@ -232,13 +232,13 @@ Then, can you add three horizontal lines? Steps to follow:
 - or make another variable to calculate `height/3 * i`
 - and/or make another variable to set the number of row and replace 3 with it.
 
-     let positionY; 
-     let m = 3; // start with 3-column system but I can change it later
+       let positionY; 
+       let m = 3; // start with 3-row system but I can change it later
   
-     for(let i = 0; i < m; i++) {
-         positionY = height/m * i;
-         line(0, positionY, width, positionY);
-     }
+       for(let i = 0; i < m; i++) {
+          positionY = height/m * i;
+          line(0, positionY, width, positionY);
+       }
 
 
 
