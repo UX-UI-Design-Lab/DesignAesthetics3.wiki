@@ -246,12 +246,28 @@ By now, can you draw by code the grid system you sketched? What do you need to c
 
 ### Nested Loop
 
+You can embed another loop inside of the loop. It is useful to plot 2-D space, when we want to repeat a certain amount shapes on X-axis (that will create a row of repeated shapes) and then want to repeat that row several times on Y-axis. (vice versa)
 
+For example, I want to draw five rectangles, then the pseudo code will be like this:
+     
+     for(let i = 0; i < 5; i++) {
+          circle(change_x, change_y, diameter);
+     }
+
+If I want to draw this row of five circles several times (let's try four rows), I can repeat this whole for-statement.
+
+     for(let j = 0; j < 4; j++) {
+          for(let i = 0; i < 5; i++) {
+               circle(change_x, change_y, diameter);
+          }
+     }
+
+Conceptually, it is easy. But how to link the changes (change_x, change_y) with the changes in i and j is something we need to think (and calculate about). The assignment will help you to try your first nested for.
 
 ### assignment2: tessellation
 
 I want you to draw a tessellation (2-d pattern) - you will repeat the unit shape(s) into the grid system of your choice. 
 
-The ideal condition would be the foreground figure (positive) and background figure are balanced; suggesting opposite meaning (so it can create a new meaning when they put together -- Refer to Escher's works). 
+The ideal condition would be the foreground figure (positive) and background figure are balanced; suggesting opposite meaning (so it may create a new meaning when they put together). 
 
 
