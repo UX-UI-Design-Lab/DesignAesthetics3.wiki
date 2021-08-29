@@ -27,6 +27,8 @@ Then, try FOR.
 2) Let's change the thickness of the line (strokeWeight) - then, experiment to change the thickness by mouse position
 3) Let's change the color of the line (stroke) - then, experiment with mouse position
 
+---
+
 optional: responsive window size using windowHeight, windowWidth, and windowResized();
 
 https://p5js.org/reference/#/p5/windowResized
@@ -38,6 +40,7 @@ https://p5js.org/reference/#/p5/arc
 ![radian system](https://openlab.bmcc.cuny.edu/makerspace/wp-content/uploads/sites/144/2021/06/p5b_11.png)
 
 form Textbook - Make: Getting started with p5.js by McCarthy, Reas & Fry, p.24
+---
 
 ### activity: op(-tical illusion) art
 
