@@ -33,13 +33,16 @@ optional: responsive window size using windowHeight, windowWidth, and windowResi
 
 https://p5js.org/reference/#/p5/windowResized
 
+---
+
 optional: understanding arc (and radian system)
 
 https://p5js.org/reference/#/p5/arc
 
 ![radian system](https://openlab.bmcc.cuny.edu/makerspace/wp-content/uploads/sites/144/2021/06/p5b_11.png)
 
-form Textbook - Make: Getting started with p5.js by McCarthy, Reas & Fry, p.24
+<small> form Textbook - Make: Getting started with p5.js by McCarthy, Reas & Fry, p.24 </small>
+
 ---
 
 ### activity: op(-tical illusion) art
@@ -52,7 +55,7 @@ https://www.tate.org.uk/art/art-terms/o/op-art
 2) You will be asked to show your assignment01 without any words (about 5sec) - and we will guess three adjectives that can explain your work in the survey form.   
 3) reveal how similar or different the collected adjectives would be like.
 
-(note: this is called impression test, a part of UX research method)
+(note: this is called Impression Test, one of UX research methods)
 
 ---
 
