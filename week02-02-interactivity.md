@@ -1,8 +1,8 @@
 agenda:
 
 1. drawing lines with variables
-2. activity: op(-tical illusion) art
-3. adding interactivity to the pattern
+2. adding interactivity to the pattern
+3. activity: op(-tical illusion) art
 4. review of assignment01, adjectives
 5. Q&A and troubleshooting
 
