@@ -270,4 +270,6 @@ I want you to draw a tessellation (2-d pattern) - you will repeat the unit shape
 
 The ideal condition would be the foreground figure (positive) and background figure are balanced; suggesting opposite meaning (so it may create a new meaning when they put together). 
 
+* for your inspiration: https://www.istockphoto.com/illustrations/triangle-tessellation
+
 
