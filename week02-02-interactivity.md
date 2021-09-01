@@ -35,6 +35,8 @@ optional: responsive window size using windowHeight, windowWidth, and windowResi
 
 https://p5js.org/reference/#/p5/windowResized
 
+- draw the canvas at the center of the full screen window
+
 ---
 
 optional: understanding arc (and radian system)
@@ -56,6 +58,10 @@ https://www.tate.org.uk/art/art-terms/o/op-art
 2) make the change interactive to the mouse position
 
 - line(s)
+-- https://preview.p5js.org/UX-UI-Design-Lab/present/B6yAQtyZz
+-- https://preview.p5js.org/UX-UI-Design-Lab/present/NAUsaF_4b
+-- https://preview.p5js.org/UX-UI-Design-Lab/present/4gcX3PvbD
+
 - triangle
 - rectangle
 - circle
