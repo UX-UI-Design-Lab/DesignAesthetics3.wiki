@@ -12,11 +12,11 @@ agenda:
 
 Let's start with one line. 
 
-Then, repeat the line with regular interval.
+- Then, repeat the line in a regular interval.
 
-You will decide the size of the interval (ex. 10px) and add up the increase to the original point. 
+- You will decide the size of the interval (ex. 10px) and add up the increase to the original point. 
 
-To make it easy, let's make variables for the point coordinates. (ex. positionX, counterI, intervalG)
+- To make it easy, let's make variables for the point coordinates. (ex. positionX, counterI, intervalG)
 
 Then, try FOR. 
 
@@ -26,6 +26,8 @@ Then, try FOR.
 1) Let's change the initial value of the starting point with mouse position (mouseX or mouseY). 
 2) Let's change the thickness of the line (strokeWeight) - then, experiment to change the thickness by mouse position
 3) Let's change the color of the line (stroke) - then, experiment with mouse position
+
+maybe helpful to use noFill()
 
 ---
 
@@ -48,6 +50,16 @@ https://p5js.org/reference/#/p5/arc
 ### activity: op(-tical illusion) art
 
 https://www.tate.org.uk/art/art-terms/o/op-art
+
+1) draw one unit shape - repeat the shape by subtle changes
+2) make a color changes when repeating (gradation)
+2) make the change interactive to the mouse position
+
+- line(s)
+- triangle
+- rectangle
+- circle
+- arc
 
 ### review of assignment01, adjectives
 
