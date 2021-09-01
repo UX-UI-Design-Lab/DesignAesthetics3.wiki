@@ -1,4 +1,4 @@
-agenda:
+> agenda:
 
 1. drawing lines with variables
 2. adding interactivity to the pattern
@@ -27,7 +27,7 @@ Then, try FOR.
 2) Let's change the thickness of the line (strokeWeight) - then, experiment to change the thickness by mouse position
 3) Let's change the color of the line (stroke) - then, experiment with mouse position
 
-maybe helpful to use noFill()
+maybe helpful to use noFill() or noStroke, and test by commenting background()
 
 ---
 
@@ -59,16 +59,45 @@ https://www.tate.org.uk/art/art-terms/o/op-art
 
 - line(s)
 
--- https://preview.p5js.org/UX-UI-Design-Lab/present/B6yAQtyZz
+> - https://preview.p5js.org/UX-UI-Design-Lab/present/NAUsaF_4b
 
--- https://preview.p5js.org/UX-UI-Design-Lab/present/NAUsaF_4b
+> - https://preview.p5js.org/UX-UI-Design-Lab/present/4gcX3PvbD
 
--- https://preview.p5js.org/UX-UI-Design-Lab/present/4gcX3PvbD
+> - https://preview.p5js.org/UX-UI-Design-Lab/present/s5tDbgX-A
+
+> - https://preview.p5js.org/UX-UI-Design-Lab/present/PJeM4kkjc
 
 - triangle
+
+> - https://preview.p5js.org/UX-UI-Design-Lab/present/uKU7pXELb
+
 - rectangle
+
+- > https://preview.p5js.org/UX-UI-Design-Lab/present/XBEPiV2sP
+
+- > https://preview.p5js.org/UX-UI-Design-Lab/present/chkomtZlf
+
+- > https://preview.p5js.org/UX-UI-Design-Lab/present/XatyCT87w
+
+- > https://preview.p5js.org/UX-UI-Design-Lab/present/wuYeTNj_Y
+
 - circle
-- arc
+
+> - https://preview.p5js.org/UX-UI-Design-Lab/present/HldhtfkDd
+
+> - https://preview.p5js.org/UX-UI-Design-Lab/present/mGp6cGVWE
+
+> - https://preview.p5js.org/UX-UI-Design-Lab/present/rYLMHguxp
+
+> - https://preview.p5js.org/UX-UI-Design-Lab/present/rpKKxwhsx
+
+> - https://preview.p5js.org/UX-UI-Design-Lab/present/XspLW2To3
+
+> - https://preview.p5js.org/UX-UI-Design-Lab/present/zwPJ_lNkA
+
+> - https://preview.p5js.org/UX-UI-Design-Lab/present/b2BEOrcra
+
+
 
 ### review of assignment01, adjectives
 
