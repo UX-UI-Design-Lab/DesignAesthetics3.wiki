@@ -171,6 +171,22 @@ If you move the color-eye in the plane upward(Y-axis), it will get brighter (lig
 
 This is how you can get the code for the color.
 
+So for example, in HSL, if you want to pick any random color of green, you can try the range of hue from 70 - 170. 
+
+      colorMode(HSL, 360, 100, 100, 1); 
+      // you need this once, I set the range of HUE as 360, saturation and brightness as 100%, opacity 1 as maximum
+      
+      let randomGreen;
+      randomGreen = random(70, 170); // different greens
+      fill(randomGreen, 50, 50, 1);  // use green for the hue, set saturation and lightness as 50%, opacity 1)
+
+You can keep the same color but have different shades of the the hue.
+
+      colorMode(HSL, 360, 100, 100, 1); 
+
+      let randomS, randomL; // randomize Saturation and Lightness
+      randomS = random(0, 100); // different greens
+      fill(randomGreen, 50, 50, 1);
 
 --
 
