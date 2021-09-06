@@ -169,9 +169,9 @@ When you move the hue slide thumb to red (left end), you can see hue number as 0
 
 If you move the color-eye in the plane upward(Y-axis), it will get brighter (lightness). If you move the color-eye in the X-axis (horizontal), it will get more or less color intensity (high-saturated when the color-eye moves rightward).
 
-This is how you can get the code for the color.
+Based on this understanding you can pick the colors you want more intuitively. 
 
-So for example, in HSL, if you want to pick any random color of green, you can try the range of hue from 70 - 170. 
+For example, in HSL, if you want to pick any random color of green, you can try the range of hue from 70 - 170. 
 
       colorMode(HSL, 360, 100, 100, 1); 
       // you need this once, I set the range of HUE as 360, saturation and brightness as 100%, opacity 1 as maximum
@@ -185,14 +185,15 @@ You can keep the same color but have different shades of the the hue.
       colorMode(HSL, 360, 100, 100, 1); 
 
       let randomS, randomL; // randomize Saturation and Lightness
-      randomS = random(0, 100); // different greens
-      fill(randomGreen, 50, 50, 1);
+      randomS = random(0, 100); // pick random saturation level
+      randomL = random(0, 100); // pick random saturation level
+      fill(0, randomS, randomL, 1); // HUE:0 Red in different saturation and lightness
 
 --
 
 ###  adding noise
 
-The value created by random() are very discrete -- so when you apply the value for the visuals, it looks very jumpy. noise(), however, generates a sequence of random number that can smooth out the interval between the random numbers. So, if you apply noise(), the line may look jiggly but not so jumpy.  
+The value created by random() are very discrete -- so when you apply the value for the visuals, it looks very jumpy. noise(), however, generates a sequence of random number that can smooth out the interval between the random numbers. If you apply noise(), the line may look jiggly but not so jumpy.  
 
 Here you can see the difference: https://p5js.org/reference/#/p5/noise
 
@@ -200,7 +201,7 @@ Here you can see the difference: https://p5js.org/reference/#/p5/noise
 ###  activity: how to write pseudo-algorithm
 
 From now on, drawing is not coordinate specific but rule based. (= generative) 
-For that reason, it is good to practice how to write the rule (or algorithm). Simply speaking, you will write the step by step instruction how you want to make a certain work done. We will just use the human-language (in English) to write the rule, maybe close to the form algorithm or maybe not -- so I would call it as pseudo-. We will practice it as this weekly activity.
+For that reason, it is good to practice how to write the rule (or algorithm). Simply speaking, you will write the step by step instruction how you want to make a certain work done. We will just use the human-language (in English) to write the rule, maybe close to the form algorithm or maybe not -- so I call it as pseudo-. We will practice it as this weekly activity.
 
 ###  assignment03
 
