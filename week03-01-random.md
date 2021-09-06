@@ -2,7 +2,7 @@ agenda:
 
 1. random by definition
 2. function by definition 
-3. mapping, randomize color, position, and size
+3. randomize color, position, and size
 4. adding noise
 5. activity: how to write pseudo-algorithm
 6. assignment03
@@ -104,7 +104,7 @@ It has a name (function name) following by (). This "()" is like conceptually a 
 
 When a function is called what happens behind scene is to roll out the set of instruction or lines of code. In that process, the variables, passed from the (function) caller, are applied by the value into the codes. It may return something or may not (in that no return value situation, it only signals to the caller by a value (usually true or false) as the end of the execution whether the execution was successful or not)
 
-### mapping, randomize color, position, and size
+### randomize color, position, and size
 
 Let's use random numbers to place the shape/drawing at the random position!
 
