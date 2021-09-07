@@ -11,7 +11,7 @@ agenda:
 
 ### random by definition
 
-If something looks random, it means very hard to predict. (so if you plot random data, there should not any visual pattern, such as regression line, to be shown. It is one of the powerful (handy) tool you can take advantage of computational system -- the old solution before computation system is rolling a dice, flipping a coin, ... (any other methods can you think of when you need to pick a random choice?) -- but also hard to prove that the choice would be totally random. (so there are many stories how you cheat in gambling)
+If something looks random, it means very hard to predict. (so if you plot random data, there should not any visual pattern, such as regression line, to be shown. It is one of the powerful (handy) tools you can take advantage of computational systems -- the old solutions before computation system include rolling a dice, flipping a coin, ... (any other methods can you think of when you need to pick a random choice?) -- but also hard to prove that the choice would be totally random. (so there are many stories how you cheat in gambling)
 
 random function can be found almost every programming language. You just need to check the range of the random number is produced (or how to change/control the range of the random number to be generated). In javascript and p5, random() returns a random number between 0 to 1 (0 is included but 1 is not included, 0 <= random() < 1). floating number. (cf. integer, without any numbers after the decimal point)
 
