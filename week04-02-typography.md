@@ -1,9 +1,11 @@
 agenda:
 
-1. activity: typography, Shel Silverstein's poem
-2. (maybe optional) image
-3. (maybe optional) speed
-4. Q&A and troubleshooting
+1. a bit more experiment, rotateX, Y, Z
+2. (optional) keyboard interaction
+3. load font
+4. mouse pressed/ released 
+5. activity: typography, Shel Silverstein's poem
+6. Q&A and troubleshooting
 
 ----
 
