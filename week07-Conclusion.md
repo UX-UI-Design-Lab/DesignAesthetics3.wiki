@@ -50,6 +50,7 @@ Form&Code by Casey Reas, Chandler McWilliams, LUST
 -http://formandcode.com/code-examples/
 
 **About Web-coding**
+
 In regard to Kahn academy, there are a few great (and easy to follow, trust me my 10year old kids can do it!) courses in terms of the basics of html + css + javascript.
 - https://www.khanacademy.org/computing/computer-programming/programming
 - https://www.khanacademy.org/computing/computer-programming/programming-games-visualizations
