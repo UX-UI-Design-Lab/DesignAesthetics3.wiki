@@ -62,7 +62,11 @@ If you use W3School color picker, use the HTML5 color picker (and change the col
 
 This is how you can get the code for the color.
 
+---
 
+### extract the color
+
+You can use https://color.adobe.com/create/image to find the color in use. (of course, photoshop too!)
 
 ---
 
