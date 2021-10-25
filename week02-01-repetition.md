@@ -83,7 +83,7 @@ For example, I would like to make a variable for the width of my shape. I want t
      var myWidth; 
 
      // initial value, half of canvas width. I know I can use the system variable "width" here)
-     myWidth = width / 2 
+     myWidth = width / 2; 
      
      // use the variable myWidth to draw a rectangle
      rect(0, 0, myWidth, myWidth);
